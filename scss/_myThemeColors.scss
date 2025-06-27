@@ -1,0 +1,10 @@
+$colors: (
+    backgroundColorLight: #e2f3f5,
+    backgroundColorDark: #0e153a,
+    secondaryColor: #22d1ee,
+    cta-Color: #3d5af1,
+);
+
+@function myTheme($color-name){
+    @return map-get($colors, $color-name);
+};

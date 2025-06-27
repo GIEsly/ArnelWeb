@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  font-family: poppins;
+  font-size: 16px;
+}
+
+img {
+  width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+html {
+  font-size: 16px;
+  overflow-x: hidden;
+}
+
+header {
+  margin: 1em;
+}
+header nav {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+header nav .inner-nav {
+  display: none;
+}
+header nav .logo {
+  width: 30%;
+}
+header nav .open-menu {
+  width: 8%;
+  cursor: pointer;
+}
+
+.hero-section {
+  margin: 1em;
+}
+.hero-section .left-content {
+  text-align: center;
+}
+.hero-section .left-content .first-info {
+  font-size: 0.8rem;
+  margin-top: 4em;
+  padding-bottom: 0.7em;
+}
+.hero-section .left-content h1 {
+  font-size: 2.8rem;
+  line-height: 0.8em;
+  padding-bottom: 0.7em;
+}
+.hero-section .left-content .second-info {
+  padding-bottom: 0.7em;
+}
+.hero-section .left-content .cta-button {
+  padding: 0.5em 2em;
+  text-transform: uppercase;
+  background-color: #3d5af1;
+  color: white;
+  border: none;
+  border-radius: 2em;
+  cursor: pointer;
+  margin-bottom: 4em;
+  margin-top: 2em;
+}
+.hero-section .left-content .second-button {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 1em;
+  margin-bottom: 2em;
+}
+.hero-section .left-content .second-button img {
+  width: 2em;
+}
+.hero-section .left-content .second-button a {
+  text-transform: uppercase;
+  color: black;
+}
+
+.features {
+  background-color: #0e153a;
+  color: white;
+  padding: 0.5em;
+}
+.features .container-feature {
+  margin: 1em;
+}
+.features .container-feature .ulist-features li {
+  padding-bottom: 1em;
+  padding-left: 2.5em;
+  position: relative;
+}
+.features .container-feature .ulist-features li:before {
+  content: "";
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  background-image: url(/images/icons/check2.png);
+  background-size: cover;
+  left: 0.3em;
+  top: 0.2em;
+}
+.features .container-feature img {
+  display: none;
+}
+
+.testimonial-section {
+  background-color: #e2f3f5;
+}
+.testimonial-section .container-testimonial-section .ulist-testimonial {
+  text-align: center;
+  padding: 4em 1em 0 1em;
+}
+.testimonial-section .container-testimonial-section .ulist-testimonial li {
+  margin-bottom: 6em;
+  background-color: #22d1ee;
+  padding: 2em;
+  border-radius: 1em;
+}
+.testimonial-section .container-testimonial-section .ulist-testimonial li .qoute {
+  padding-bottom: 1em;
+}
+.testimonial-section .container-testimonial-section .ulist-testimonial li img {
+  width: 45%;
+  border-radius: 50%;
+  border: 10px solid #22d1ee;
+  margin-top: -5em;
+}
+
+.contactMe {
+  color: white;
+  background-color: #0e153a;
+}
+.contactMe .left-contact-content {
+  padding: 1em;
+}
+.contactMe .left-contact-content h2 {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  margin-bottom: 1em;
+}
+.contactMe .left-contact-content label {
+  display: block;
+  font-size: 1.2rem;
+  padding-bottom: 0.2em;
+}
+.contactMe .left-contact-content input {
+  width: 100%;
+  padding: 0.4em;
+  font-size: 1.1rem;
+  margin-bottom: 1.5em;
+  border-radius: 0.4em;
+}
+.contactMe .left-contact-content textarea {
+  width: 100%;
+  height: 15em;
+  border-radius: 0.4em;
+}
+.contactMe .left-contact-content input[type=button] {
+  background-color: #3d5af1;
+  color: white;
+  text-transform: uppercase;
+  margin-top: 1em;
+  display: unset;
+  width: 60%;
+}
+.contactMe .right-contact-content iframe {
+  width: 100%;
+}
+
+.footer {
+  background-color: #0e153a;
+  color: white;
+  text-align: center;
+  padding: 1em;
+}
+.footer p {
+  font-size: 0.8rem;
+  opacity: 0.2;
+}

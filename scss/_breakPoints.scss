@@ -1,0 +1,7 @@
+$mobile-1: 500px;
+
+@mixin mobile-1{
+    @media (min-width: #{$mobile-1}){
+        @content;
+    };
+}
