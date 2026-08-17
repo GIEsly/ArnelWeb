@@ -1,0 +1,1 @@
+THis is nothing to do with some who will not allow to be commited in their same burden. In the past life, i have been seen over the past years that the said motivation and learning are now being process by the one who created our universe. Therefor, The most number one in this worl id to be more patiantly wait for your time and be guided by the grace of the lord
